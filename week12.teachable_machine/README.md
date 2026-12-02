@@ -1,3 +1,6 @@
+
+https://github.com/user-attachments/assets/351d744f-c831-4cfa-9ac8-c7d3521e686a
+
 I wanted to make a game similar to Breakout. So, I used teachable machine train three classes for three state, moving left, moving right, and staying still. I placed blue and green Post-it notes on a white background to train the mode. The blue square on white paper means moving left. The green square on whiye paper means moving right. When only my face is in the camera view, it means staying still. Then I created the basic game elements in p5js, the paddle, the ball, and the collision detection. 
 
 ![P1](./image/left.jpg)
